@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RepositoryUrl>https://github.com/Abderrelmsd/Prism</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Abderrelmsd/Prism</PackageProjectUrl>
+    <PackageId>Prism</PackageId>
+    <Description>Feature flags and gates: flags for unfinished work, gates that keep a feature off unless the context qualifies (a certified country, say), tenant overrides and percentage rollouts.</Description>
+    <RootNamespace>Prism</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Prism.Tests" />
+  </ItemGroup>
+</Project>
