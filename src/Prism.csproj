@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Prism</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Prism</PackageProjectUrl>
-    <PackageId>abderrelmsd.Prism</PackageId>
+    <PackageId>Abderrelmsd.Prism</PackageId>
     <Description>Feature flags and gates: flags for unfinished work, gates that keep a feature off unless the context qualifies (a certified country, say), tenant overrides and percentage rollouts.</Description>
     <PackageTags>dotnet;csharp;feature-flags;feature-toggles;rollout;multi-tenant</PackageTags>
     <RootNamespace>Prism</RootNamespace>
