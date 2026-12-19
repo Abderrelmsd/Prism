@@ -7,7 +7,7 @@ flag can reach a stable percentage of tenants.
 ## Install
 
 ```bash
-dotnet add package Prism
+dotnet add package abderrelmsd.Prism
 ```
 
 ## Quick start
